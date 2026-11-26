@@ -40,6 +40,10 @@ ul { list-style:none }
 .yr { font:400 8pt var(--sans); color:var(--faint); font-variant-numeric:tabular-nums; padding-top:1px; letter-spacing:.04em }
 .tl b, .ft b { font:500 9.4pt var(--sans); color:var(--ink) }
 .tl i, .ft i { font:italic 400 9pt var(--serif); color:var(--accent); margin-left:8px }
+/* CURRENT in red (Zac 2026-11-26: "make CURRENT in red so we can see it") */
+:root { --red:#B8322A } :root[data-theme="dark"] { --red:#F0675C }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --red:#F0675C } }
+.ft i.cur { color:var(--red) }
 .loc { display:block; font:300 8pt var(--sans); color:var(--mute); margin-top:1px }
 .note { font:italic 400 9.2pt/1.5 var(--serif); color:var(--mute); margin-top:10px; padding-left:46px }
 .fl li { padding:5px 0; border-top:1px solid var(--line) } .fl li:first-child { border-top:0; padding-top:0 }
@@ -74,7 +78,7 @@ ul { list-style:none }
   .note { padding-left:0 }
 }
 
-@media print { .page { zoom:1 !important; max-width:8.5in; padding:.7in .75in .5in !important } .pdf { display:none } .top .pp { display:inline !important } @page { size:letter; margin:0 } }
+@media print { .page { zoom:1 !important; max-width:8.5in; padding:.55in .75in .4in !important } h1 { margin-top:.4in } .pdf { display:none } .top .pp { display:inline !important } @page { size:letter; margin:0 } }
 .top .pp { display:none }
 </style>
 </head>
@@ -93,7 +97,7 @@ ul { list-style:none }
     <ul><li>Recording Techniques &amp; MIDI 1 &amp; 2</li><li>Advanced Recording &amp; Mix Techniques</li><li>Film Theory</li></ul></section>
   </div>
   <div>
-   <section class="s-free"><h2>Freelance Projects</h2><ul class="fl"><li><div class="ft"><b>Luciano Design</b><i>Current</i></div><p>Sound design elements for gaming projects</p></li><li><div class="ft"><b>Nifty Gateway</b></div><p>Theme music for the <em>Awkward Astronauts</em> video game</p></li><li><div class="ft"><b>OpenSea</b></div><p>Creator of the world’s first performance NFT series, <em>Permanent Dreamscape</em></p></li></ul></section>
+   <section class="s-free"><h2>Freelance Projects</h2><ul class="fl"><li><div class="ft"><b>Cosmic Creatures</b><i class="cur">Current</i></div><p>Creator and producer of a creature-collecting video game, available on the App Store and Google Play</p></li><li><div class="ft"><b>Luciano Design</b><i class="cur">Current</i></div><p>Sound design elements for gaming projects</p></li><li><div class="ft"><b>Nifty Gateway</b></div><p>Theme music for the <em>Awkward Astronauts</em> video game</p></li><li><div class="ft"><b>OpenSea</b></div><p>Creator of the world’s first performance NFT series, <em>Permanent Dreamscape</em></p></li></ul></section>
    <section class="s-awards"><h2>Awards</h2><ul class="tl"><li><span class="yr">2012</span><div><b>Second Place</b><span class="loc">John Lennon International Songwriting Contest</span></div></li><li><span class="yr">2014</span><div><b>Musician of the Year</b><span class="loc">Raw Indie Arts Awards</span></div></li><li><span class="yr">2016</span><div><b>Best Music Score</b><span class="loc">Reynolds School of Journalism, UNR</span></div></li><li><span class="yr">2017</span><div><b>Best Electronic Musician</b><span class="loc">Forte Awards Reno</span></div></li></ul></section>
    <section class="s-press"><h2>Featured In</h2><p class="press"><span>Channel 5 News Reno</span><span class="sep"> · </span><span>PBS Reno</span><span class="sep"> · </span><span>Relix Magazine</span><span class="sep"> · </span><span>Reno News &amp; Review</span><span class="sep"> · </span><span>The Sagebrush</span><span class="sep"> · </span><span>Insight Magazine</span><span class="sep"> · </span><span>Brushfire Literary Arts Journal</span><span class="sep"> · </span><span>Boulder City Review</span><span class="sep"> · </span><span>Reno Gazette Journal</span><span class="sep"> · </span><span>Wolfpack Radio</span><span class="sep"> · </span><span>5th Wall Art Gallery</span><span class="sep"> · </span><span>The Worst Little Podcast</span><span class="sep"> · </span><span>France Public Television</span></p></section>
   </div>
