@@ -104,7 +104,8 @@ footer{color:var(--dim);font-size:14px;text-align:center;text-shadow:0 1px 10px 
 /* ⭐ the stores are live (Zac 2026-11-18: pre-order + pre-register public) — the same badge layout as "soon", glass + hover like every link */
 .btn.store{flex-direction:column;gap:3px;min-height:0;padding-block:12px 11px;border-radius:12px;font-size:11px;letter-spacing:.14em}
 .btn.store .ic{position:static;transform:none;width:26px;height:26px;margin-bottom:6px}
-.btn.store .lead{padding:0;font-size:10.5px;letter-spacing:.16em;color:var(--dim)}
+.btn.store .lead{padding:0;font-size:12px;letter-spacing:.14em;color:#e6dccb} /* Zac 12-01: the small top line was hard to read (10.5px Cinzel in --dim) */
+.btn.store{padding-inline:8px} .btn.store .lead{white-space:nowrap} /* side by side on big phones (421–440 px) the line needs 155 px: keep it on one line */
 .btn.store b{font:700 15px/1.2 var(--display);letter-spacing:.14em;color:var(--cream)}
 .stores .pc{grid-column:1/-1} /* Zac 12-01: the free PC demo on itch, under the two stores */
 .mail .mailic{width:24px;height:24px}
